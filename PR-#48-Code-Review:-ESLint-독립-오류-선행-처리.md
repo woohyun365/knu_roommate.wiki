@@ -1,4 +1,4 @@
-# PR #47 Code Review: ESLint 독립 오류 선행 처리
+# PR #48 Code Review: ESLint 독립 오류 선행 처리
 
 > **PR**: `refactor/pr0-eslint-independent -> dev`
 > **변경 파일**: 2개 (+7 / -5)
