@@ -1,4 +1,4 @@
-# PR #48 리뷰 결정: 세션 가드 + 만료 fail-close
+# PR #47 리뷰 결정: 세션 가드 + 만료 fail-close
 
 - PR: `refactor/pr1-session-guard-expiry -> dev`
 - 리뷰 소스: codex-review + security-reviewer 에이전트
