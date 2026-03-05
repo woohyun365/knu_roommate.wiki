@@ -1,4 +1,4 @@
-# PR #48 Code Review: 세션 가드 적용 및 만료 fail-close 전환
+# PR #47 Code Review: 세션 가드 적용 및 만료 fail-close 전환
 
 > **PR**: `refactor/pr1-session-guard-expiry -> dev`
 > **변경 파일**: 2개 (+20 / -2)
