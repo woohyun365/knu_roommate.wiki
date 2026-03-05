@@ -1,4 +1,4 @@
-# PR #47 리뷰 결정: ESLint 독립 오류 선행 처리
+# PR #48 리뷰 결정: ESLint 독립 오류 선행 처리
 
 - PR: `refactor/pr0-eslint-independent -> dev`
 - 리뷰 소스: codex-review + 수동 코드 대조
